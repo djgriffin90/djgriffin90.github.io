@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://djgriffin90.github.io/sitemap.xml
