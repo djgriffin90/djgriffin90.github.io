@@ -310,3 +310,19 @@ body{background:var(--paper)}
   .compact-guide .podium-score strong{font-size:1.75rem}
   .compact-guide .podium-score span{font-size:.49rem;letter-spacing:.04em}
 }
+
+
+/* Compact category score breakdown for the approved guide pilot */
+.compact-guide .rank-reasons{display:grid;grid-template-columns:1fr;gap:12px}
+.compact-guide .rank-product{padding:10px 0;border-bottom:1px solid #e7e9e3}
+.compact-guide .rank-product:last-child{border-bottom:0;padding-bottom:0}
+.compact-guide .category-scores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 0}
+.compact-guide .category-scores span{display:flex;flex-direction:column;gap:3px;padding:6px 7px;background:#f4f6f2;border-radius:6px;color:#657064;font-size:.65rem;line-height:1.2}
+.compact-guide .category-scores b{font-size:.88rem;color:var(--green)}
+.compact-guide .rank-product ul{margin:6px 0}
+.compact-guide .buy-checks li{margin:11px 0;line-height:1.5}
+@media(max-width:700px){
+ .compact-guide .category-scores{gap:4px}
+ .compact-guide .category-scores span{padding:5px 4px;font-size:.56rem}
+ .compact-guide .category-scores b{font-size:.78rem}
+}
