@@ -206,3 +206,4 @@ body{background:var(--paper)}
 .score-podium-item:hover{border-color:var(--green)}
 .score-podium-disclosure{font:.61rem/1.35 var(--sans);color:var(--muted);margin:7px 0 0}
 @media(max-width:620px){.score-podium{padding:11px}.score-podium-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.score-podium-grid:has(> .score-podium-item:only-child){grid-template-columns:minmax(0,1fr)}.score-podium-item{min-height:110px;padding:8px}.score-podium-score b{font-size:1.5rem}.score-podium-name{font-size:.7rem}.score-podium-verdict{font-size:.6rem}.score-podium-head{align-items:flex-start}.score-podium-head a{font-size:.62rem}}
+.score-podium-action{display:block;margin-top:7px;padding-top:6px;border-top:1px solid #e7ebe4;font:800 .62rem var(--sans);color:var(--green)}
