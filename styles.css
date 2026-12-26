@@ -165,3 +165,23 @@ body{background:var(--paper)}
 .guide-bottom-links a:hover{text-decoration:underline}
 @media(max-width:760px){.guide-product-grid{grid-template-columns:1fr 1fr}.guide-product-image-link{height:170px}.guide-shop-strip,.guide-bottom-shop{align-items:flex-start;flex-direction:column}.guide-shop-button{width:100%}.guide-bottom-links{justify-content:flex-start}}
 @media(max-width:480px){.guide-product-grid{grid-template-columns:1fr}.guide-product-image-link{height:210px}.guide-product-shortlist{padding:16px}.guide-product-card-body{padding:13px}}
+
+/* Prominent, consistent Good Buy Score + compact comparison tables */
+.score-spotlight{display:flex;align-items:center;gap:18px;background:linear-gradient(115deg,#e8eee5,#f6f3eb);border:1px solid #cfd9cd;border-left:6px solid var(--green);border-radius:10px;padding:17px 20px;margin:18px 0 22px}
+.score-spotlight-mark{width:76px;height:76px;flex:0 0 76px;border:3px solid var(--green);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--green);font-family:var(--sans)}
+.score-spotlight-mark strong{font-size:2rem;line-height:1;font-weight:800;letter-spacing:-.06em}
+.score-spotlight-mark span{font-size:.48rem;line-height:1.1;letter-spacing:.12em;text-align:center;font-weight:800;margin-top:3px}
+.score-spotlight-copy{min-width:0}
+.score-kicker{display:block;font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.score-spotlight-copy>strong{display:block;font:800 1.12rem/1.25 var(--sans);color:var(--ink)}
+.score-spotlight-copy p{font:.79rem/1.5 var(--sans);color:#58655b;margin:5px 0 6px}
+.score-spotlight-copy a{font:800 .76rem var(--sans);text-decoration:none}
+.guide-compare{margin:18px 0 28px}
+.guide-compare-heading{margin:0 0 10px}
+.guide-compare-heading h2{font-size:1.25rem;margin:7px 0 5px}
+.guide-compare-heading p{font:.78rem/1.5 var(--sans);color:var(--muted);margin:0}
+.guide-compare .comparison-wrap{margin:10px 0 0;padding:0;border-radius:8px}
+.guide-compare .compare-table{font:.78rem/1.45 var(--sans);min-width:620px}
+.guide-compare .compare-table th,.guide-compare .compare-table td{padding:9px 10px}
+.guide-compare .compare-table thead th{font-size:.7rem;letter-spacing:.02em}
+@media(max-width:620px){.score-spotlight{gap:12px;padding:14px}.score-spotlight-mark{width:64px;height:64px;flex-basis:64px}.score-spotlight-mark strong{font-size:1.7rem}.score-spotlight-copy>strong{font-size:1rem}.score-spotlight-copy p{font-size:.73rem}.guide-compare-heading h2{font-size:1.1rem}}
