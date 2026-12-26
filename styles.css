@@ -256,3 +256,57 @@ body{background:var(--paper)}
   .compact-guide .podium-photo img{padding:2px}
   .compact-guide .podium-buy{font-size:.68rem;padding:10px 4px}
 }
+
+
+/* Cat litter podium refinement: maximize full product image without cropping */
+.compact-guide .podium-photo{
+  height:360px;
+  padding:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:#fff;
+}
+.compact-guide .podium-photo img{
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:100%;
+  object-fit:contain;
+  padding:0;
+}
+.compact-guide .podium-score{
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin:4px 0 12px;
+  padding:9px 12px;
+  border:1px solid #d8e2d5;
+  border-radius:8px;
+  background:#f0f4ed;
+  color:var(--green);
+}
+.compact-guide .podium-score strong{
+  font-size:2.65rem;
+  line-height:.95;
+  font-weight:900;
+  letter-spacing:-.07em;
+  color:var(--green);
+}
+.compact-guide .podium-score span{
+  max-width:78px;
+  font-size:.58rem;
+  line-height:1.25;
+  font-weight:800;
+  letter-spacing:.07em;
+  text-transform:uppercase;
+  color:#667468;
+}
+@media(max-width:700px){
+  .compact-guide .podium-photo{height:255px;padding:7px}
+  .compact-guide .podium-score{gap:5px;padding:7px 6px}
+  .compact-guide .podium-score strong{font-size:1.75rem}
+  .compact-guide .podium-score span{font-size:.49rem;letter-spacing:.04em}
+}
