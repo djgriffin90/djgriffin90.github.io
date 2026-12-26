@@ -236,3 +236,9 @@ body{background:var(--paper)}
 .buy-checks{padding-left:19px;margin:0}.buy-checks li{font-size:.88rem;line-height:1.45;margin:9px 0}
 .box-links{margin:12px 0 0}.compact-disclosure{font-size:.68rem;color:var(--muted);margin-top:14px}
 @media(max-width:700px){.podium-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.podium-card{padding:7px}.podium-photo{height:135px}.podium-card h3{font-size:.78rem;min-height:3.2em}.podium-rank{font-size:.78rem}.podium-score strong{font-size:1.55rem}.podium-score{display:block}.podium-score span{display:block;font-size:.58rem}.podium-buy{font-size:.65rem;padding:8px 4px}.guide-box{padding:13px}.rank-reasons{grid-template-columns:1fr;gap:8px}.box-heading h2{font-size:1.15rem}}
+
+
+/* Larger product photography in the compact guide podium */
+.compact-guide .podium-photo{height:270px;padding:4px}
+.compact-guide .podium-photo img{padding:2px}
+@media(max-width:700px){.compact-guide .podium-photo{height:190px}}
