@@ -191,7 +191,7 @@ body{background:var(--paper)}
 .score-podium-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
 .score-podium-head strong{font:800 .74rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--green)}
 .score-podium-head a{font:700 .68rem var(--sans);text-decoration:none;white-space:nowrap}
-.score-podium-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.score-podium-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.score-podium-grid:has(> .score-podium-item:only-child){grid-template-columns:minmax(0,1fr)}
 .score-podium-item{position:relative;display:flex;flex-direction:column;min-width:0;min-height:120px;padding:11px 11px 10px;background:#fff;border:1px solid #e0e5dd;border-radius:8px;text-decoration:none;color:var(--ink)}
 .score-podium-item:first-child{border:2px solid #b69a52;background:#fffdf6}
 .score-podium-rank{font:800 .58rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#8a7136}
@@ -205,4 +205,4 @@ body{background:var(--paper)}
 .score-podium-empty strong{color:var(--ink)}
 .score-podium-item:hover{border-color:var(--green)}
 .score-podium-disclosure{font:.61rem/1.35 var(--sans);color:var(--muted);margin:7px 0 0}
-@media(max-width:620px){.score-podium{padding:11px}.score-podium-grid{gap:6px}.score-podium-item{min-height:110px;padding:8px}.score-podium-score b{font-size:1.5rem}.score-podium-name{font-size:.7rem}.score-podium-verdict{font-size:.6rem}.score-podium-head{align-items:flex-start}.score-podium-head a{font-size:.62rem}}
+@media(max-width:620px){.score-podium{padding:11px}.score-podium-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.score-podium-grid:has(> .score-podium-item:only-child){grid-template-columns:minmax(0,1fr)}.score-podium-item{min-height:110px;padding:8px}.score-podium-score b{font-size:1.5rem}.score-podium-name{font-size:.7rem}.score-podium-verdict{font-size:.6rem}.score-podium-head{align-items:flex-start}.score-podium-head a{font-size:.62rem}}
