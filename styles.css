@@ -380,3 +380,49 @@ body{background:var(--paper)}
   .compact-guide .category-scores b{font-size:1.1rem}
   .compact-guide .rank-product li{font-size:.92rem}
 }
+
+
+/* Field Guide color refinement: warm paper background and distinct podium ranks.
+   Purchase/link button styles are intentionally unchanged. */
+:root{--paper:#f2f1e9}
+body{background:var(--paper)}
+
+/* Three ranked product cards: restrained, accessible-tint backgrounds. */
+.compact-guide .podium-card:nth-child(1){
+  background:#e8efe6;
+  border:1px solid #b8cbb5;
+}
+.compact-guide .podium-card:nth-child(1) .podium-rank,
+.compact-guide .podium-card:nth-child(1) .podium-score strong{color:#315b3d}
+.compact-guide .podium-card:nth-child(2){
+  background:#e9eef2;
+  border:1px solid #c1ccd6;
+}
+.compact-guide .podium-card:nth-child(2) .podium-rank,
+.compact-guide .podium-card:nth-child(2) .podium-score strong{color:#50677c}
+.compact-guide .podium-card:nth-child(3){
+  background:#f2e8e0;
+  border:1px solid #d8c0af;
+}
+.compact-guide .podium-card:nth-child(3) .podium-rank,
+.compact-guide .podium-card:nth-child(3) .podium-score strong{color:#875a43}
+
+/* Compact score podium used on the other guide layouts. */
+.score-podium-grid>.score-podium-item:nth-child(1){
+  background:#e8efe6;
+  border:2px solid #b8cbb5;
+}
+.score-podium-grid>.score-podium-item:nth-child(1) .score-podium-rank,
+.score-podium-grid>.score-podium-item:nth-child(1) .score-podium-score{color:#315b3d}
+.score-podium-grid>.score-podium-item:nth-child(2){
+  background:#e9eef2;
+  border:1px solid #c1ccd6;
+}
+.score-podium-grid>.score-podium-item:nth-child(2) .score-podium-rank,
+.score-podium-grid>.score-podium-item:nth-child(2) .score-podium-score{color:#50677c}
+.score-podium-grid>.score-podium-item:nth-child(3){
+  background:#f2e8e0;
+  border:1px solid #d8c0af;
+}
+.score-podium-grid>.score-podium-item:nth-child(3) .score-podium-rank,
+.score-podium-grid>.score-podium-item:nth-child(3) .score-podium-score{color:#875a43}
